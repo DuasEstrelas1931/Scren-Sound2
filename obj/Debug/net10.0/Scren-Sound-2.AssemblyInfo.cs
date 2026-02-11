@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Scren-Sound-2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a9f32b85e6a8efb66e59f018ccc979b766585213")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e703c3105edbac708d9cd158fa51d5627c306718")]
 [assembly: System.Reflection.AssemblyProductAttribute("Scren-Sound-2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Scren-Sound-2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
